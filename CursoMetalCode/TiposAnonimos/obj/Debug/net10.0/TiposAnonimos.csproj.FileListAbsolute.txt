@@ -1,0 +1,17 @@
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\bin\Debug\net10.0\TiposAnonimos.exe
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\bin\Debug\net10.0\TiposAnonimos.deps.json
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\bin\Debug\net10.0\TiposAnonimos.runtimeconfig.json
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\bin\Debug\net10.0\TiposAnonimos.runtimeconfig.dev.json
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\bin\Debug\net10.0\TiposAnonimos.dll
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\bin\Debug\net10.0\TiposAnonimos.pdb
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\obj\Debug\net10.0\TiposAnonimos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\obj\Debug\net10.0\TiposAnonimos.AssemblyInfoInputs.cache
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\obj\Debug\net10.0\TiposAnonimos.AssemblyInfo.cs
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\obj\Debug\net10.0\TiposAnonimos.csproj.CoreCompileInputs.cache
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\obj\Debug\net10.0\TiposAnonimos.sourcelink.json
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\obj\Debug\net10.0\TiposAnonimos.dll
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\obj\Debug\net10.0\refint\TiposAnonimos.dll
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\obj\Debug\net10.0\TiposAnonimos.pdb
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\obj\Debug\net10.0\TiposAnonimos.genruntimeconfig.cache
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\obj\Debug\net10.0\ref\TiposAnonimos.dll
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\TiposAnonimos\obj\Debug\net10.0\TiposAno.BFF7C938.Up2Date

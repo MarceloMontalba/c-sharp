@@ -1,24 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj": {}
+    "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj": {}
   },
   "projects": {
-    "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj": {
+    "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj",
+        "projectUniqueName": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj",
         "projectName": "Sobreescritura",
-        "projectPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj",
-        "packagesPath": "C:\\Users\\chelo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\obj\\",
+        "projectPath": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj",
+        "packagesPath": "C:\\Users\\Chelo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\chelo\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\Chelo\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [

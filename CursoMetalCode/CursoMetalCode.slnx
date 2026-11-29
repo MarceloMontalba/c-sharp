@@ -2,9 +2,11 @@
   <Project Path="ClasesYObjetos/ClasesYObjetos.csproj" />
   <Project Path="Herencia/Herencia.csproj" />
   <Project Path="Json/Json.csproj" Id="1f679794-60bd-493f-a5be-8369163cf0a8" />
+  <Project Path="Listas/Listas.csproj" Id="0bb4fe93-9536-4039-960d-b8ebec4a7b6e" />
   <Project Path="Propiedades/Propiedades.csproj" />
   <Project Path="SerializacionObjetos/SerializacionObjetos.csproj" Id="58720fb4-7e16-407c-975a-855f2f72420e" />
   <Project Path="Sobrecarga/Sobrecarga.csproj" />
   <Project Path="Sobreescritura/Sobreescritura.csproj" Id="388ff8a9-cfbc-4828-a6ca-97fc3dc6a2a9" />
   <Project Path="Static/Static.csproj" Id="96b14f01-692f-4f76-b8b1-a884d8064c60" />
+  <Project Path="TiposAnonimos/TiposAnonimos.csproj" Id="43e44574-7934-47ce-9452-5d61ed1814ed" />
 </Solution>

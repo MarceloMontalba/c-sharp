@@ -1,0 +1,17 @@
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\bin\Debug\net10.0\Listas.exe
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\bin\Debug\net10.0\Listas.deps.json
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\bin\Debug\net10.0\Listas.runtimeconfig.json
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\bin\Debug\net10.0\Listas.runtimeconfig.dev.json
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\bin\Debug\net10.0\Listas.dll
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\bin\Debug\net10.0\Listas.pdb
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\obj\Debug\net10.0\Listas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\obj\Debug\net10.0\Listas.AssemblyInfoInputs.cache
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\obj\Debug\net10.0\Listas.AssemblyInfo.cs
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\obj\Debug\net10.0\Listas.csproj.CoreCompileInputs.cache
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\obj\Debug\net10.0\Listas.sourcelink.json
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\obj\Debug\net10.0\Listas.dll
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\obj\Debug\net10.0\refint\Listas.dll
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\obj\Debug\net10.0\Listas.pdb
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\obj\Debug\net10.0\Listas.genruntimeconfig.cache
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\obj\Debug\net10.0\ref\Listas.dll
+C:\Users\Chelo\Documents\Git\curso-csharp-1\CursoMetalCode\Listas\obj\Debug\net10.0\Listas.csproj.Up2Date

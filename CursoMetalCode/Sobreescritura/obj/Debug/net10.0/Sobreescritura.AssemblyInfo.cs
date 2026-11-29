@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Sobreescritura")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a52e4657ce2ff35a055c94d0394b4439634fd661")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+48a80c981738aec0fb31602e9e6d8d839aed4150")]
 [assembly: System.Reflection.AssemblyProductAttribute("Sobreescritura")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Sobreescritura")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

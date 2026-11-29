@@ -1,9 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\",
+  "WorkspaceRootPath": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{58720FB4-7E16-407C-975A-855F2F72420E}|SerializacionObjetos\\SerializacionObjetos.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\serializacionobjetos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{43E44574-7934-47CE-9452-5D61ED1814ED}|TiposAnonimos\\TiposAnonimos.csproj|c:\\users\\chelo\\documents\\git\\curso-csharp-1\\cursometalcode\\tiposanonimos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43E44574-7934-47CE-9452-5D61ED1814ED}|TiposAnonimos\\TiposAnonimos.csproj|solutionrelative:tiposanonimos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58720FB4-7E16-407C-975A-855F2F72420E}|SerializacionObjetos\\SerializacionObjetos.csproj|c:\\users\\chelo\\documents\\git\\curso-csharp-1\\cursometalcode\\serializacionobjetos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{58720FB4-7E16-407C-975A-855F2F72420E}|SerializacionObjetos\\SerializacionObjetos.csproj|solutionrelative:serializacionobjetos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -20,13 +24,27 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\SerializacionObjetos\\Program.cs",
-              "RelativeDocumentMoniker": "SerializacionObjetos\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\SerializacionObjetos\\Program.cs*",
-              "RelativeToolTip": "SerializacionObjetos\\Program.cs*",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBcAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\TiposAnonimos\\Program.cs",
+              "RelativeDocumentMoniker": "TiposAnonimos\\Program.cs",
+              "ToolTip": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\TiposAnonimos\\Program.cs",
+              "RelativeToolTip": "TiposAnonimos\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwBEAAAChAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T02:30:47.348Z",
+              "WhenOpened": "2026-11-29T12:57:50.116Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\SerializacionObjetos\\Program.cs",
+              "RelativeDocumentMoniker": "SerializacionObjetos\\Program.cs",
+              "ToolTip": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\SerializacionObjetos\\Program.cs",
+              "RelativeToolTip": "SerializacionObjetos\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T12:23:30.16Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

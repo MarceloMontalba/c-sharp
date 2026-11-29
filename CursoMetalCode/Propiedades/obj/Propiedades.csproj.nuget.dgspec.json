@@ -1,24 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Propiedades.csproj": {}
+    "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Propiedades.csproj": {}
   },
   "projects": {
-    "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Propiedades.csproj": {
+    "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Propiedades.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Propiedades.csproj",
+        "projectUniqueName": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Propiedades.csproj",
         "projectName": "Propiedades",
-        "projectPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Propiedades.csproj",
-        "packagesPath": "C:\\Users\\chelo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Propiedades\\obj\\",
+        "projectPath": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Propiedades.csproj",
+        "packagesPath": "C:\\Users\\Chelo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Propiedades\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\chelo\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\Chelo\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [

@@ -28,8 +28,14 @@ namespace SerializacionObjetos
                                     "{\"Name\" : \"Pikantus\", \"Brand\" : \"Erdinger\"}," +
                                     "{\"Name\" : \"Cristal Lager\", \"Brand\" : \"Cristal\"}"
                                   + "]";
-            Console.WriteLine(objetoJson2);
 
+            Beer[] cervezasJson = JsonSerializer.Deserialize<Beer[]>(objetoJson2);
+            foreach (var cervecita in cervezasJson)
+            {
+                Console.WriteLine("+++++++++++++++++++INICIO CERVEZA+++++++++++++++++++");
+                Console.WriteLine($"Nombre : {cervecita.Name}.\nMarca  : {cervecita.Brand}.");
+                Console.WriteLine("++++++++++++++++++++FIN CERVEZA++++++++++++++++++++");
+            }
         }
     }
 
