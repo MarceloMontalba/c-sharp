@@ -1,20 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Herencia\\Herencia.csproj": {}
+    "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Herencia\\Herencia.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Herencia\\Herencia.csproj": {
+    "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Herencia\\Herencia.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Herencia\\Herencia.csproj",
+        "projectUniqueName": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Herencia\\Herencia.csproj",
         "projectName": "Herencia",
-        "projectPath": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Herencia\\Herencia.csproj",
-        "packagesPath": "C:\\Users\\Chelo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Chelo\\Documents\\Git\\curso-csharp-1\\CursoMetalCode\\Herencia\\obj\\",
+        "projectPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Herencia\\Herencia.csproj",
+        "packagesPath": "C:\\Users\\chelo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Herencia\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\Chelo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\chelo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [

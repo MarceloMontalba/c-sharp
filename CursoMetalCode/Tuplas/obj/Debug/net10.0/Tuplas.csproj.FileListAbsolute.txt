@@ -1,0 +1,17 @@
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\bin\Debug\net10.0\Tuplas.exe
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\bin\Debug\net10.0\Tuplas.deps.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\bin\Debug\net10.0\Tuplas.runtimeconfig.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\bin\Debug\net10.0\Tuplas.runtimeconfig.dev.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\bin\Debug\net10.0\Tuplas.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\bin\Debug\net10.0\Tuplas.pdb
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\obj\Debug\net10.0\Tuplas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\obj\Debug\net10.0\Tuplas.AssemblyInfoInputs.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\obj\Debug\net10.0\Tuplas.AssemblyInfo.cs
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\obj\Debug\net10.0\Tuplas.csproj.CoreCompileInputs.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\obj\Debug\net10.0\Tuplas.sourcelink.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\obj\Debug\net10.0\Tuplas.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\obj\Debug\net10.0\refint\Tuplas.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\obj\Debug\net10.0\Tuplas.pdb
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\obj\Debug\net10.0\Tuplas.genruntimeconfig.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\obj\Debug\net10.0\ref\Tuplas.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Tuplas\obj\Debug\net10.0\Tuplas.csproj.Up2Date

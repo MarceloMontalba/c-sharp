@@ -1,0 +1,17 @@
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\bin\Debug\net10.0\Excepciones.exe
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\bin\Debug\net10.0\Excepciones.deps.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\bin\Debug\net10.0\Excepciones.runtimeconfig.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\bin\Debug\net10.0\Excepciones.runtimeconfig.dev.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\bin\Debug\net10.0\Excepciones.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\bin\Debug\net10.0\Excepciones.pdb
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\obj\Debug\net10.0\Excepciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\obj\Debug\net10.0\Excepciones.AssemblyInfoInputs.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\obj\Debug\net10.0\Excepciones.AssemblyInfo.cs
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\obj\Debug\net10.0\Excepciones.csproj.CoreCompileInputs.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\obj\Debug\net10.0\Excepciones.sourcelink.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\obj\Debug\net10.0\Excepciones.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\obj\Debug\net10.0\refint\Excepciones.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\obj\Debug\net10.0\Excepciones.pdb
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\obj\Debug\net10.0\Excepciones.genruntimeconfig.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\obj\Debug\net10.0\ref\Excepciones.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\Excepciones\obj\Debug\net10.0\Excepcio.37A8D31E.Up2Date

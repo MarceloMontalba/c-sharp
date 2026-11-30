@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TiposAnonimos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+48a80c981738aec0fb31602e9e6d8d839aed4150")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+df9627449e6531e132ff5dc4d9fc20af7d9bb0d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("TiposAnonimos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TiposAnonimos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
