@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj": {}
+    "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj": {}
   },
   "projects": {
-    "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj": {
+    "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj",
+        "projectUniqueName": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj",
         "projectName": "Sobreescritura",
-        "projectPath": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj",
-        "packagesPath": "C:\\Users\\QR54601\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\obj\\",
+        "projectPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\Sobreescritura.csproj",
+        "packagesPath": "C:\\Users\\chelo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobreescritura\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\QR54601\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\chelo\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

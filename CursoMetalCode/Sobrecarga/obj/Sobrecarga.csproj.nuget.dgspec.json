@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\Sobrecarga.csproj": {}
+    "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\Sobrecarga.csproj": {}
   },
   "projects": {
-    "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\Sobrecarga.csproj": {
+    "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\Sobrecarga.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\Sobrecarga.csproj",
+        "projectUniqueName": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\Sobrecarga.csproj",
         "projectName": "Sobrecarga",
-        "projectPath": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\Sobrecarga.csproj",
-        "packagesPath": "C:\\Users\\QR54601\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\obj\\",
+        "projectPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\Sobrecarga.csproj",
+        "packagesPath": "C:\\Users\\chelo\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\QR54601\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\chelo\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

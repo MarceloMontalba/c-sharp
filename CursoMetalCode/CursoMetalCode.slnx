@@ -4,6 +4,8 @@
   <Project Path="ExcepcionesPersonalizadas/ExcepcionesPersonalizadas.csproj" Id="0657ea7d-3f88-4271-b07f-9ba63a293d66" />
   <Project Path="Herencia/Herencia.csproj" />
   <Project Path="Json/Json.csproj" Id="1f679794-60bd-493f-a5be-8369163cf0a8" />
+  <Project Path="LINQ/LINQ.csproj" Id="00c0492c-a243-406a-9de0-cbb0a9d6e989" />
+  <Project Path="LINQWithJoin/LINQWithJoin.csproj" Id="c15f2c5a-f1e5-4f09-bdba-f809253de414" />
   <Project Path="Listas/Listas.csproj" Id="0bb4fe93-9536-4039-960d-b8ebec4a7b6e" />
   <Project Path="Propiedades/Propiedades.csproj" />
   <Project Path="SerializacionObjetos/SerializacionObjetos.csproj" Id="58720fb4-7e16-407c-975a-855f2f72420e" />

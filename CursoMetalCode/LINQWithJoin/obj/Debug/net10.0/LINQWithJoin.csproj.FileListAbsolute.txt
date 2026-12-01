@@ -1,0 +1,17 @@
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\bin\Debug\net10.0\LINQWithJoin.exe
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\bin\Debug\net10.0\LINQWithJoin.deps.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\bin\Debug\net10.0\LINQWithJoin.runtimeconfig.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\bin\Debug\net10.0\LINQWithJoin.runtimeconfig.dev.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\bin\Debug\net10.0\LINQWithJoin.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\bin\Debug\net10.0\LINQWithJoin.pdb
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\obj\Debug\net10.0\LINQWithJoin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\obj\Debug\net10.0\LINQWithJoin.AssemblyInfoInputs.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\obj\Debug\net10.0\LINQWithJoin.AssemblyInfo.cs
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\obj\Debug\net10.0\LINQWithJoin.csproj.CoreCompileInputs.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\obj\Debug\net10.0\LINQWithJoin.sourcelink.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\obj\Debug\net10.0\LINQWithJoin.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\obj\Debug\net10.0\refint\LINQWithJoin.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\obj\Debug\net10.0\LINQWithJoin.pdb
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\obj\Debug\net10.0\LINQWithJoin.genruntimeconfig.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\obj\Debug\net10.0\ref\LINQWithJoin.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\LINQWithJoin\obj\Debug\net10.0\LINQWith.6E215D9F.Up2Date
