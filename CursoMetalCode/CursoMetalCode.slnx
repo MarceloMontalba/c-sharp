@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="BaseDeDatos/BaseDeDatos.csproj" Id="e3c64bf8-8fe3-4659-9bac-9facfc80732c" />
   <Project Path="ClasesYObjetos/ClasesYObjetos.csproj" />
   <Project Path="Excepciones/Excepciones.csproj" Id="40ed04ab-73bd-4b07-bb14-a15cb1db8fde" />
   <Project Path="ExcepcionesPersonalizadas/ExcepcionesPersonalizadas.csproj" Id="0657ea7d-3f88-4271-b07f-9ba63a293d66" />
