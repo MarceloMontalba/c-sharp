@@ -1,6 +1,9 @@
 <Solution>
   <Project Path="BaseDeDatos/BaseDeDatos.csproj" Id="e3c64bf8-8fe3-4659-9bac-9facfc80732c" />
+  <Project Path="BD/BD.csproj" Id="f623b777-a664-49b9-a674-aaace53fe348" />
   <Project Path="ClasesYObjetos/ClasesYObjetos.csproj" />
+  <Project Path="EntityFrameworkSistem/EntityFrameworkSistem.csproj" Id="be93eee9-e1fc-4b2c-9682-26d936dafc0b" />
+  <Project Path="EntityFrameworkSistem2/EntityFrameworkSistem2.csproj" Id="8bf32b2c-9158-4942-a77a-ff7c6a34de48" />
   <Project Path="Excepciones/Excepciones.csproj" Id="40ed04ab-73bd-4b07-bb14-a15cb1db8fde" />
   <Project Path="ExcepcionesPersonalizadas/ExcepcionesPersonalizadas.csproj" Id="0657ea7d-3f88-4271-b07f-9ba63a293d66" />
   <Project Path="Herencia/Herencia.csproj" />

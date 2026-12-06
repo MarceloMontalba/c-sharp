@@ -3,20 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E3C64BF8-8FE3-4659-9BAC-9FACFC80732C}|BaseDeDatos\\BaseDeDatos.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\basededatos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E3C64BF8-8FE3-4659-9BAC-9FACFC80732C}|BaseDeDatos\\BaseDeDatos.csproj|solutionrelative:basededatos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\EntityFrameworkSistem2\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EntityFrameworkSistem2\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E3C64BF8-8FE3-4659-9BAC-9FACFC80732C}|BaseDeDatos\\BaseDeDatos.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\basededatos\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E3C64BF8-8FE3-4659-9BAC-9FACFC80732C}|BaseDeDatos\\BaseDeDatos.csproj|solutionrelative:basededatos\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E3C64BF8-8FE3-4659-9BAC-9FACFC80732C}|BaseDeDatos\\BaseDeDatos.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\basededatos\\personadb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E3C64BF8-8FE3-4659-9BAC-9FACFC80732C}|BaseDeDatos\\BaseDeDatos.csproj|solutionrelative:basededatos\\personadb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E3C64BF8-8FE3-4659-9BAC-9FACFC80732C}|BaseDeDatos\\BaseDeDatos.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\basededatos\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E3C64BF8-8FE3-4659-9BAC-9FACFC80732C}|BaseDeDatos\\BaseDeDatos.csproj|solutionrelative:basededatos\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BD\\Models\\CsharpDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BD\\Models\\CsharpDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,61 +18,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Persona.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BaseDeDatos\\Persona.cs",
-              "RelativeDocumentMoniker": "BaseDeDatos\\Persona.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BaseDeDatos\\Persona.cs",
-              "RelativeToolTip": "BaseDeDatos\\Persona.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBYAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T19:23:08.221Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BaseDeDatos\\Program.cs",
-              "RelativeDocumentMoniker": "BaseDeDatos\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BaseDeDatos\\Program.cs*",
-              "RelativeToolTip": "BaseDeDatos\\Program.cs*",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAIwCUAAAAfAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\EntityFrameworkSistem2\\Program.cs",
+              "RelativeDocumentMoniker": "EntityFrameworkSistem2\\Program.cs",
+              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\EntityFrameworkSistem2\\Program.cs",
+              "RelativeToolTip": "EntityFrameworkSistem2\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T14:21:00.009Z",
+              "WhenOpened": "2026-12-05T22:21:06.177Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "DB.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BaseDeDatos\\DB.cs",
-              "RelativeDocumentMoniker": "BaseDeDatos\\DB.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BaseDeDatos\\DB.cs",
-              "RelativeToolTip": "BaseDeDatos\\DB.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBIAAAAJAAAAAAAAAA==",
+              "Title": "CsharpDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BD\\Models\\CsharpDbContext.cs",
+              "RelativeDocumentMoniker": "BD\\Models\\CsharpDbContext.cs",
+              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BD\\Models\\CsharpDbContext.cs",
+              "RelativeToolTip": "BD\\Models\\CsharpDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBgAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:24:48.513Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PersonaDb.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BaseDeDatos\\PersonaDb.cs",
-              "RelativeDocumentMoniker": "BaseDeDatos\\PersonaDb.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BaseDeDatos\\PersonaDb.cs",
-              "RelativeToolTip": "BaseDeDatos\\PersonaDb.cs",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAmwGQAAAA9AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:24:22.831Z",
+              "WhenOpened": "2026-12-05T21:43:29.927Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
