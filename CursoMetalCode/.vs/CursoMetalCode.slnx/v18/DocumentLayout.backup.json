@@ -3,12 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\EntityFrameworkSistem2\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EntityFrameworkSistem2\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BD\\Models\\CsharpDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BD\\Models\\CsharpDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8BF32B2C-9158-4942-A77A-FF7C6A34DE48}|EntityFrameworkSistem2\\EntityFrameworkSistem2.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\entityframeworksistem2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BF32B2C-9158-4942-A77A-FF7C6A34DE48}|EntityFrameworkSistem2\\EntityFrameworkSistem2.csproj|solutionrelative:entityframeworksistem2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,25 +22,11 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\EntityFrameworkSistem2\\Program.cs",
               "RelativeDocumentMoniker": "EntityFrameworkSistem2\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\EntityFrameworkSistem2\\Program.cs",
-              "RelativeToolTip": "EntityFrameworkSistem2\\Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\EntityFrameworkSistem2\\Program.cs*",
+              "RelativeToolTip": "EntityFrameworkSistem2\\Program.cs*",
+              "ViewState": "AgIAABgAAAAAAAAAAADwvywAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-05T22:21:06.177Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CsharpDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BD\\Models\\CsharpDbContext.cs",
-              "RelativeDocumentMoniker": "BD\\Models\\CsharpDbContext.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\BD\\Models\\CsharpDbContext.cs",
-              "RelativeToolTip": "BD\\Models\\CsharpDbContext.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBgAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T21:43:29.927Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
