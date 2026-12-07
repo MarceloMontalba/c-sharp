@@ -1,0 +1,17 @@
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\bin\Debug\net10.0\ParadigmaFuncional.exe
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\bin\Debug\net10.0\ParadigmaFuncional.deps.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\bin\Debug\net10.0\ParadigmaFuncional.runtimeconfig.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\bin\Debug\net10.0\ParadigmaFuncional.runtimeconfig.dev.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\bin\Debug\net10.0\ParadigmaFuncional.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\bin\Debug\net10.0\ParadigmaFuncional.pdb
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\obj\Debug\net10.0\ParadigmaFuncional.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\obj\Debug\net10.0\ParadigmaFuncional.AssemblyInfoInputs.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\obj\Debug\net10.0\ParadigmaFuncional.AssemblyInfo.cs
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\obj\Debug\net10.0\ParadigmaFuncional.csproj.CoreCompileInputs.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\obj\Debug\net10.0\ParadigmaFuncional.sourcelink.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\obj\Debug\net10.0\ParadigmaFuncional.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\obj\Debug\net10.0\refint\ParadigmaFuncional.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\obj\Debug\net10.0\ParadigmaFuncional.pdb
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\obj\Debug\net10.0\ParadigmaFuncional.genruntimeconfig.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\obj\Debug\net10.0\ref\ParadigmaFuncional.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\CursoMetalCode\ParadigmaFuncional\obj\Debug\net10.0\Paradigm.7D79866A.Up2Date

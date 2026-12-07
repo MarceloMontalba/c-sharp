@@ -11,6 +11,7 @@
   <Project Path="LINQ/LINQ.csproj" Id="00c0492c-a243-406a-9de0-cbb0a9d6e989" />
   <Project Path="LINQWithJoin/LINQWithJoin.csproj" Id="c15f2c5a-f1e5-4f09-bdba-f809253de414" />
   <Project Path="Listas/Listas.csproj" Id="0bb4fe93-9536-4039-960d-b8ebec4a7b6e" />
+  <Project Path="ParadigmaFuncional/ParadigmaFuncional.csproj" Id="d2a81f88-8073-4f88-b776-449245970a7b" />
   <Project Path="Propiedades/Propiedades.csproj" />
   <Project Path="SerializacionObjetos/SerializacionObjetos.csproj" Id="58720fb4-7e16-407c-975a-855f2f72420e" />
   <Project Path="Sobrecarga/Sobrecarga.csproj" />
