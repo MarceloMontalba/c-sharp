@@ -3,40 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{96B14F01-692F-4F76-B8B1-A884D8064C60}|Static\\Static.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\static\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96B14F01-692F-4F76-B8B1-A884D8064C60}|Static\\Static.csproj|solutionrelative:static\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0657EA7D-3F88-4271-B07F-9BA63A293D66}|ExcepcionesPersonalizadas\\ExcepcionesPersonalizadas.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\excepcionespersonalizadas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0657EA7D-3F88-4271-B07F-9BA63A293D66}|ExcepcionesPersonalizadas\\ExcepcionesPersonalizadas.csproj|solutionrelative:excepcionespersonalizadas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8BF32B2C-9158-4942-A77A-FF7C6A34DE48}|EntityFrameworkSistem2\\EntityFrameworkSistem2.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\entityframeworksistem2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8BF32B2C-9158-4942-A77A-FF7C6A34DE48}|EntityFrameworkSistem2\\EntityFrameworkSistem2.csproj|solutionrelative:entityframeworksistem2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{43E44574-7934-47CE-9452-5D61ED1814ED}|TiposAnonimos\\TiposAnonimos.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\tiposanonimos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{43E44574-7934-47CE-9452-5D61ED1814ED}|TiposAnonimos\\TiposAnonimos.csproj|solutionrelative:tiposanonimos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B76D3412-F143-37F3-1338-F5B9532B52B7}|Sobrecarga\\Sobrecarga.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\sobrecarga\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B76D3412-F143-37F3-1338-F5B9532B52B7}|Sobrecarga\\Sobrecarga.csproj|solutionrelative:sobrecarga\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C569A75C-1EFE-84C5-549A-66E56DE88A76}|Propiedades\\Propiedades.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\propiedades\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C569A75C-1EFE-84C5-549A-66E56DE88A76}|Propiedades\\Propiedades.csproj|solutionrelative:propiedades\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C569A75C-1EFE-84C5-549A-66E56DE88A76}|Propiedades\\Propiedades.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\propiedades\\propiedades.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{C569A75C-1EFE-84C5-549A-66E56DE88A76}|Propiedades\\Propiedades.csproj|solutionrelative:propiedades\\propiedades.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F679794-60BD-493F-A5BE-8369163CF0A8}|Json\\Json.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\json\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1F679794-60BD-493F-A5BE-8369163CF0A8}|Json\\Json.csproj|solutionrelative:json\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7FB453B-D312-FCEB-8112-2E2F65A30331}|Herencia\\Herencia.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\herencia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7FB453B-D312-FCEB-8112-2E2F65A30331}|Herencia\\Herencia.csproj|solutionrelative:herencia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2A81F88-8073-4F88-B776-449245970A7B}|ParadigmaFuncional\\ParadigmaFuncional.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\paradigmafuncional\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2A81F88-8073-4F88-B776-449245970A7B}|ParadigmaFuncional\\ParadigmaFuncional.csproj|solutionrelative:paradigmafuncional\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{58720FB4-7E16-407C-975A-855F2F72420E}|SerializacionObjetos\\SerializacionObjetos.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\serializacionobjetos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58720FB4-7E16-407C-975A-855F2F72420E}|SerializacionObjetos\\SerializacionObjetos.csproj|solutionrelative:serializacionobjetos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -52,13 +24,13 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Static\\Program.cs",
-              "RelativeDocumentMoniker": "Static\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Static\\Program.cs",
-              "RelativeToolTip": "Static\\Program.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\ExcepcionesPersonalizadas\\Program.cs",
+              "RelativeDocumentMoniker": "ExcepcionesPersonalizadas\\Program.cs",
+              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\ExcepcionesPersonalizadas\\Program.cs",
+              "RelativeToolTip": "ExcepcionesPersonalizadas\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCAAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T13:51:35.911Z",
+              "WhenOpened": "2026-12-08T15:01:47.315Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -66,111 +38,13 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\EntityFrameworkSistem2\\Program.cs",
-              "RelativeDocumentMoniker": "EntityFrameworkSistem2\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\EntityFrameworkSistem2\\Program.cs",
-              "RelativeToolTip": "EntityFrameworkSistem2\\Program.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\SerializacionObjetos\\Program.cs",
+              "RelativeDocumentMoniker": "SerializacionObjetos\\Program.cs",
+              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\SerializacionObjetos\\Program.cs",
+              "RelativeToolTip": "SerializacionObjetos\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwB8AAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T13:51:13.621Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\TiposAnonimos\\Program.cs",
-              "RelativeDocumentMoniker": "TiposAnonimos\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\TiposAnonimos\\Program.cs",
-              "RelativeToolTip": "TiposAnonimos\\Program.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T13:50:55.845Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Program.cs",
-              "RelativeDocumentMoniker": "Propiedades\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Program.cs",
-              "RelativeToolTip": "Propiedades\\Program.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T13:50:25.663Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Propiedades",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Propiedades.csproj",
-              "RelativeDocumentMoniker": "Propiedades\\Propiedades.csproj",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Propiedades\\Propiedades.csproj",
-              "RelativeToolTip": "Propiedades\\Propiedades.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-08T13:50:21.917Z",
-              "EditorCaption": "",
-              "OwnerCaption": "Propiedades"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Json\\Program.cs",
-              "RelativeDocumentMoniker": "Json\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Json\\Program.cs",
-              "RelativeToolTip": "Json\\Program.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T13:49:52.572Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Herencia\\Program.cs",
-              "RelativeDocumentMoniker": "Herencia\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Herencia\\Program.cs",
-              "RelativeToolTip": "Herencia\\Program.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T13:49:28.799Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\Program.cs",
-              "RelativeDocumentMoniker": "Sobrecarga\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Sobrecarga\\Program.cs",
-              "RelativeToolTip": "Sobrecarga\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T13:49:06.265Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\ParadigmaFuncional\\Program.cs",
-              "RelativeDocumentMoniker": "ParadigmaFuncional\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\ParadigmaFuncional\\Program.cs",
-              "RelativeToolTip": "ParadigmaFuncional\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T12:05:42.758Z",
+              "WhenOpened": "2026-12-08T14:25:18.895Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
