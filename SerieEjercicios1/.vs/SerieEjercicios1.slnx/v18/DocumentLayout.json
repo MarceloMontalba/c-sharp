@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{EF74B697-3E84-4563-8884-DD941FF9A6CE}|Ejercicio3\\Ejercicio3.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios1\\ejercicio3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF74B697-3E84-4563-8884-DD941FF9A6CE}|Ejercicio3\\Ejercicio3.csproj|solutionrelative:ejercicio3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C1364DA6-0C68-4B86-9A87-E323B48B6C41}|Ejercicio2\\Ejercicio2.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios1\\ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1364DA6-0C68-4B86-9A87-E323B48B6C41}|Ejercicio2\\Ejercicio2.csproj|solutionrelative:ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -22,11 +26,25 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio3\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio3\\Program.cs",
+              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio3\\Program.cs",
+              "RelativeToolTip": "Ejercicio3\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T23:35:42.895Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "CuentaBancaria.cs",
               "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\CuentaBancaria.cs",
               "RelativeDocumentMoniker": "Ejercicio2\\CuentaBancaria.cs",
@@ -35,12 +53,11 @@
               "ViewState": "AgIAAAYAAAAAAAAAAAAcwBEAAABdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T16:35:18.641Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "SaldoInsuficienteException.cs",
               "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\SaldoInsuficienteException.cs",
               "RelativeDocumentMoniker": "Ejercicio2\\SaldoInsuficienteException.cs",
@@ -49,18 +66,17 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T16:28:38.275Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\Program.cs",
               "RelativeDocumentMoniker": "Ejercicio2\\Program.cs",
               "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\Program.cs",
               "RelativeToolTip": "Ejercicio2\\Program.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAmwBIAAABeAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwA0AAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T16:26:37.113Z",
               "EditorCaption": "",
