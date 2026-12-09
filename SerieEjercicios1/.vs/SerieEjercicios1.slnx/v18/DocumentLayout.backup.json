@@ -1,21 +1,25 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\",
+  "WorkspaceRootPath": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EF74B697-3E84-4563-8884-DD941FF9A6CE}|Ejercicio3\\Ejercicio3.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios1\\ejercicio3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A69029EA-70C3-4107-805E-A4D87F44665E}|Ejercicio4\\Ejercicio4.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\serieejercicios1\\ejercicio4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A69029EA-70C3-4107-805E-A4D87F44665E}|Ejercicio4\\Ejercicio4.csproj|solutionrelative:ejercicio4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF74B697-3E84-4563-8884-DD941FF9A6CE}|Ejercicio3\\Ejercicio3.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\serieejercicios1\\ejercicio3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EF74B697-3E84-4563-8884-DD941FF9A6CE}|Ejercicio3\\Ejercicio3.csproj|solutionrelative:ejercicio3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1364DA6-0C68-4B86-9A87-E323B48B6C41}|Ejercicio2\\Ejercicio2.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios1\\ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C1364DA6-0C68-4B86-9A87-E323B48B6C41}|Ejercicio2\\Ejercicio2.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\serieejercicios1\\ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1364DA6-0C68-4B86-9A87-E323B48B6C41}|Ejercicio2\\Ejercicio2.csproj|solutionrelative:ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1364DA6-0C68-4B86-9A87-E323B48B6C41}|Ejercicio2\\Ejercicio2.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios1\\ejercicio2\\saldoinsuficienteexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C1364DA6-0C68-4B86-9A87-E323B48B6C41}|Ejercicio2\\Ejercicio2.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\serieejercicios1\\ejercicio2\\saldoinsuficienteexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1364DA6-0C68-4B86-9A87-E323B48B6C41}|Ejercicio2\\Ejercicio2.csproj|solutionrelative:ejercicio2\\saldoinsuficienteexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1364DA6-0C68-4B86-9A87-E323B48B6C41}|Ejercicio2\\Ejercicio2.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios1\\ejercicio2\\cuentabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C1364DA6-0C68-4B86-9A87-E323B48B6C41}|Ejercicio2\\Ejercicio2.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\serieejercicios1\\ejercicio2\\cuentabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1364DA6-0C68-4B86-9A87-E323B48B6C41}|Ejercicio2\\Ejercicio2.csproj|solutionrelative:ejercicio2\\cuentabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -32,11 +36,25 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio3\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios1\\Ejercicio4\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio4\\Program.cs",
+              "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios1\\Ejercicio4\\Program.cs",
+              "RelativeToolTip": "Ejercicio4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T13:02:37.321Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios1\\Ejercicio3\\Program.cs",
               "RelativeDocumentMoniker": "Ejercicio3\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio3\\Program.cs*",
-              "RelativeToolTip": "Ejercicio3\\Program.cs*",
-              "ViewState": "AgIAABUAAAAAAAAAAAAuwCcAAABGAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios1\\Ejercicio3\\Program.cs",
+              "RelativeToolTip": "Ejercicio3\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T23:35:42.895Z",
               "EditorCaption": "",
@@ -44,11 +62,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "CuentaBancaria.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\CuentaBancaria.cs",
+              "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\CuentaBancaria.cs",
               "RelativeDocumentMoniker": "Ejercicio2\\CuentaBancaria.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\CuentaBancaria.cs",
+              "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\CuentaBancaria.cs",
               "RelativeToolTip": "Ejercicio2\\CuentaBancaria.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAcwBEAAABdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -57,11 +75,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "SaldoInsuficienteException.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\SaldoInsuficienteException.cs",
+              "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\SaldoInsuficienteException.cs",
               "RelativeDocumentMoniker": "Ejercicio2\\SaldoInsuficienteException.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\SaldoInsuficienteException.cs",
+              "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\SaldoInsuficienteException.cs",
               "RelativeToolTip": "Ejercicio2\\SaldoInsuficienteException.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -70,16 +88,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\Program.cs",
               "RelativeDocumentMoniker": "Ejercicio2\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\Program.cs",
+              "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios1\\Ejercicio2\\Program.cs",
               "RelativeToolTip": "Ejercicio2\\Program.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAmwA0AAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T16:26:37.113Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

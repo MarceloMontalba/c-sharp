@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{83A01A2B-6437-4C88-900F-467EEFC16405}|Tuplas\\Tuplas.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\tuplas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A01A2B-6437-4C88-900F-467EEFC16405}|Tuplas\\Tuplas.csproj|solutionrelative:tuplas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0657EA7D-3F88-4271-B07F-9BA63A293D66}|ExcepcionesPersonalizadas\\ExcepcionesPersonalizadas.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\cursometalcode\\excepcionespersonalizadas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0657EA7D-3F88-4271-B07F-9BA63A293D66}|ExcepcionesPersonalizadas\\ExcepcionesPersonalizadas.csproj|solutionrelative:excepcionespersonalizadas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -24,6 +28,20 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Tuplas\\Program.cs",
+              "RelativeDocumentMoniker": "Tuplas\\Program.cs",
+              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\Tuplas\\Program.cs",
+              "RelativeToolTip": "Tuplas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:28:07.268Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\ExcepcionesPersonalizadas\\Program.cs",
               "RelativeDocumentMoniker": "ExcepcionesPersonalizadas\\Program.cs",
               "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\ExcepcionesPersonalizadas\\Program.cs",
@@ -36,7 +54,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\CursoMetalCode\\SerializacionObjetos\\Program.cs",
               "RelativeDocumentMoniker": "SerializacionObjetos\\Program.cs",
@@ -45,7 +63,6 @@
               "ViewState": "AgIAAAcAAAAAAAAAAAAQwB8AAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T14:25:18.895Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
