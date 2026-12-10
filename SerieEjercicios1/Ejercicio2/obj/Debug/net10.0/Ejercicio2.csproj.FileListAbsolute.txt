@@ -15,3 +15,20 @@ C:\Users\chelo\Documents\GitHub\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\D
 C:\Users\chelo\Documents\GitHub\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\Ejercicio2.genruntimeconfig.cache
 C:\Users\chelo\Documents\GitHub\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\ref\Ejercicio2.dll
 C:\Users\chelo\Documents\GitHub\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\Ejercicio2.csproj.Up2Date
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\bin\Debug\net10.0\Ejercicio2.exe
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\bin\Debug\net10.0\Ejercicio2.deps.json
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\bin\Debug\net10.0\Ejercicio2.runtimeconfig.json
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\bin\Debug\net10.0\Ejercicio2.runtimeconfig.dev.json
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\bin\Debug\net10.0\Ejercicio2.dll
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\bin\Debug\net10.0\Ejercicio2.pdb
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\Ejercicio2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\Ejercicio2.AssemblyInfoInputs.cache
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\Ejercicio2.AssemblyInfo.cs
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\Ejercicio2.csproj.CoreCompileInputs.cache
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\Ejercicio2.sourcelink.json
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\Ejercicio2.dll
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\refint\Ejercicio2.dll
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\Ejercicio2.pdb
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\Ejercicio2.genruntimeconfig.cache
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\ref\Ejercicio2.dll
+C:\Users\QR54601\Documents\GitHub - Marcelo Montalba\curso-csharp-1\SerieEjercicios1\Ejercicio2\obj\Debug\net10.0\Ejercicio2.csproj.Up2Date
