@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{8BF32B2C-9158-4942-A77A-FF7C6A34DE48}|EntityFrameworkSistem2\\EntityFrameworkSistem2.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\cursometalcode\\entityframeworksistem2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BF32B2C-9158-4942-A77A-FF7C6A34DE48}|EntityFrameworkSistem2\\EntityFrameworkSistem2.csproj|solutionrelative:entityframeworksistem2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D2A81F88-8073-4F88-B776-449245970A7B}|ParadigmaFuncional\\ParadigmaFuncional.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\cursometalcode\\paradigmafuncional\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2A81F88-8073-4F88-B776-449245970A7B}|ParadigmaFuncional\\ParadigmaFuncional.csproj|solutionrelative:paradigmafuncional\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -36,11 +40,25 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\EntityFrameworkSistem2\\Program.cs",
+              "RelativeDocumentMoniker": "EntityFrameworkSistem2\\Program.cs",
+              "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\EntityFrameworkSistem2\\Program.cs",
+              "RelativeToolTip": "EntityFrameworkSistem2\\Program.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAiwHoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T13:20:56.87Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\ParadigmaFuncional\\Program.cs",
               "RelativeDocumentMoniker": "ParadigmaFuncional\\Program.cs",
               "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\ParadigmaFuncional\\Program.cs",
               "RelativeToolTip": "ParadigmaFuncional\\Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAD4AAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T13:04:29.972Z",
               "EditorCaption": "",
@@ -48,7 +66,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "ParadigmaFuncional",
               "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\ParadigmaFuncional\\ParadigmaFuncional.csproj",
               "RelativeDocumentMoniker": "ParadigmaFuncional\\ParadigmaFuncional.csproj",
@@ -57,12 +75,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-09T13:04:26.93Z",
-              "EditorCaption": "",
               "OwnerCaption": "ParadigmaFuncional"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\Tuplas\\Program.cs",
               "RelativeDocumentMoniker": "Tuplas\\Program.cs",
@@ -71,12 +88,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T18:28:07.268Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\ExcepcionesPersonalizadas\\Program.cs",
               "RelativeDocumentMoniker": "ExcepcionesPersonalizadas\\Program.cs",
@@ -89,7 +105,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoMetalCode\\SerializacionObjetos\\Program.cs",
               "RelativeDocumentMoniker": "SerializacionObjetos\\Program.cs",
