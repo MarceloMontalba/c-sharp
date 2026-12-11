@@ -3,7 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoBasicoCSharp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{92C716B8-453E-49E0-B007-381427240EBC}|EstructuraWhile\\EstructuraWhile.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\cursobasicocsharp\\estructurawhile\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D4784A06-7BC6-4C86-AAB4-12CA0BB54AED}|Vectores\\Vectores.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\cursobasicocsharp\\vectores\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4784A06-7BC6-4C86-AAB4-12CA0BB54AED}|Vectores\\Vectores.csproj|solutionrelative:vectores\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C716B8-453E-49E0-B007-381427240EBC}|EstructuraWhile\\EstructuraWhile.csproj|C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoBasicoCSharp\\estructurawhile\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{92C716B8-453E-49E0-B007-381427240EBC}|EstructuraWhile\\EstructuraWhile.csproj|solutionrelative:estructurawhile\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -28,11 +32,25 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoBasicoCSharp\\Vectores\\Program.cs",
+              "RelativeDocumentMoniker": "Vectores\\Program.cs",
+              "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoBasicoCSharp\\Vectores\\Program.cs",
+              "RelativeToolTip": "Vectores\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T13:04:11.212Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoBasicoCSharp\\EstructuraWhile\\Program.cs",
               "RelativeDocumentMoniker": "EstructuraWhile\\Program.cs",
               "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoBasicoCSharp\\EstructuraWhile\\Program.cs",
               "RelativeToolTip": "EstructuraWhile\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T13:38:59.29Z",
               "EditorCaption": "",
@@ -40,7 +58,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoBasicoCSharp\\Metodos\\Program.cs",
               "RelativeDocumentMoniker": "Metodos\\Program.cs",
@@ -49,12 +67,11 @@
               "ViewState": "AgIAAAQAAAAAAAAAAAAIwB0AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-20T13:03:03.752Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\CursoBasicoCSharp\\Matrices\\Program.cs",
               "RelativeDocumentMoniker": "Matrices\\Program.cs",
