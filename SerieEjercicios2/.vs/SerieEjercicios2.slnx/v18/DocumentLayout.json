@@ -1,10 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios2\\",
+  "WorkspaceRootPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{62A66284-22FE-4C3B-9667-B62D17E2EB8C}|Ejercicio3\\Ejercicio3.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\serieejercicios2\\ejercicio3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62A66284-22FE-4C3B-9667-B62D17E2EB8C}|Ejercicio3\\Ejercicio3.csproj|solutionrelative:ejercicio3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E05F4E93-AFDD-43DC-AA9F-5EE7A6C1E183}|Ejercicio4\\Ejercicio4.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios2\\ejercicio4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05F4E93-AFDD-43DC-AA9F-5EE7A6C1E183}|Ejercicio4\\Ejercicio4.csproj|solutionrelative:ejercicio4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -20,13 +20,13 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios2\\Ejercicio3\\Program.cs",
-              "RelativeDocumentMoniker": "Ejercicio3\\Program.cs",
-              "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios2\\Ejercicio3\\Program.cs",
-              "RelativeToolTip": "Ejercicio3\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABwAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios2\\Ejercicio4\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio4\\Program.cs",
+              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios2\\Ejercicio4\\Program.cs",
+              "RelativeToolTip": "Ejercicio4\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T18:42:18.575Z",
+              "WhenOpened": "2026-12-12T20:02:05.703Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

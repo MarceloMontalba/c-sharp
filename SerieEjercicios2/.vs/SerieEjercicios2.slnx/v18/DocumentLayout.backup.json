@@ -1,14 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios2\\",
+  "WorkspaceRootPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8D375B0A-A688-4CDF-9D38-60B7235FAB5A}|Ejercicio2\\Ejercicio2.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\serieejercicios2\\ejercicio2\\conversormoneda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8D375B0A-A688-4CDF-9D38-60B7235FAB5A}|Ejercicio2\\Ejercicio2.csproj|solutionrelative:ejercicio2\\conversormoneda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8D375B0A-A688-4CDF-9D38-60B7235FAB5A}|Ejercicio2\\Ejercicio2.csproj|c:\\users\\qr54601\\documents\\github - marcelo montalba\\curso-csharp-1\\serieejercicios2\\ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8D375B0A-A688-4CDF-9D38-60B7235FAB5A}|Ejercicio2\\Ejercicio2.csproj|solutionrelative:ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E05F4E93-AFDD-43DC-AA9F-5EE7A6C1E183}|Ejercicio4\\Ejercicio4.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios2\\ejercicio4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E05F4E93-AFDD-43DC-AA9F-5EE7A6C1E183}|Ejercicio4\\Ejercicio4.csproj|solutionrelative:ejercicio4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,28 +19,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ConversorMoneda.cs",
-              "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios2\\Ejercicio2\\ConversorMoneda.cs",
-              "RelativeDocumentMoniker": "Ejercicio2\\ConversorMoneda.cs",
-              "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios2\\Ejercicio2\\ConversorMoneda.cs*",
-              "RelativeToolTip": "Ejercicio2\\ConversorMoneda.cs*",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T14:03:17.566Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios2\\Ejercicio2\\Program.cs",
-              "RelativeDocumentMoniker": "Ejercicio2\\Program.cs",
-              "ToolTip": "C:\\Users\\QR54601\\Documents\\GitHub - Marcelo Montalba\\curso-csharp-1\\SerieEjercicios2\\Ejercicio2\\Program.cs",
-              "RelativeToolTip": "Ejercicio2\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABTAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios2\\Ejercicio4\\Program.cs",
+              "RelativeDocumentMoniker": "Ejercicio4\\Program.cs",
+              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios2\\Ejercicio4\\Program.cs*",
+              "RelativeToolTip": "Ejercicio4\\Program.cs*",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwC4AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T14:02:13.758Z",
+              "WhenOpened": "2026-12-12T20:02:05.703Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
