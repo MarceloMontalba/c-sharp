@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EntityFrameworkSistem2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1a687990d548ac74365cd815adc71dcba7d5082a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e3d7569a71a69a6b385e105806123068effa5ad9")]
 [assembly: System.Reflection.AssemblyProductAttribute("EntityFrameworkSistem2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EntityFrameworkSistem2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
