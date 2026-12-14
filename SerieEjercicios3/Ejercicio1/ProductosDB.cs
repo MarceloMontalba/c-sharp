@@ -17,32 +17,47 @@ namespace Ejercicio1
             query += $"VALUES(@nombre, @precio, @stock)";
 
             Connect();
-            SqlCommand command = new SqlCommand(query, _connection);
-            command.Parameters.AddWithValue("@nombre", nombre);
-            command.Parameters.AddWithValue("@precio", precio);
-            command.Parameters.AddWithValue("@stock", stock);
 
-            command.ExecuteNonQuery();
-            Close();
+            try
+            {
+                using SqlCommand command = new SqlCommand(query, _connection);
+                command.Parameters.AddWithValue("@nombre", nombre);
+                command.Parameters.AddWithValue("@precio", precio);
+                command.Parameters.AddWithValue("@stock", stock);
+
+                command.ExecuteNonQuery();
+            } finally
+            {
+                Close();
+            }
         }
 
         public void BuscarPorPrecioMaximo(decimal maxPrecio)
         {
-            string query = $"SELECT * FROM Productos;";
+            string query = $"SELECT Id, Nombre, Precio, Stock ";
+            query += "FROM Productos WHERE Precio<=@maxPrecio;";
 
             Connect();
-            SqlCommand command = new SqlCommand(query, _connection);
-            SqlDataReader reader = command.ExecuteReader();
 
-            while (reader.Read())
+            try
             {
-                int         id = reader.GetInt16(0);
-                string  nombre = reader.GetString(1);
-                decimal precio = reader.GetDecimal(2);
-                int     stock  = reader.GetInt32(3);
+                using SqlCommand command = new SqlCommand(query, _connection);
+                command.Parameters.AddWithValue("@maxPrecio", maxPrecio);
+                using SqlDataReader reader = command.ExecuteReader();
 
-                if (precio <= maxPrecio)
+                while (reader.Read())
+                {
+                    int id = reader.GetInt16(0);
+                    string nombre = reader.GetString(1);
+                    decimal precio = reader.GetDecimal(2);
+                    int stock = reader.GetInt32(3);
+
                     Console.WriteLine($"ID: {id}; NOMBRE: {nombre}; PRECIO: {precio}; STOCK: {stock}");
+                }
+            }
+            finally
+            {
+                Close();
             }
         }
 
@@ -50,27 +65,31 @@ namespace Ejercicio1
         {
             Connect();
 
-            string query = "SELECT Id, Nombre, Precio, Stock FROM Productos WHERE Id=@id;";
-            SqlCommand command = new SqlCommand(query, _connection);
-            command.Parameters.AddWithValue("@id", productoId);
+            try
+            {
+                string query = "SELECT Id, Nombre, Precio, Stock FROM Productos WHERE Id=@id;";
+                using SqlCommand command = new SqlCommand(query, _connection);
+                command.Parameters.AddWithValue("@id", productoId);
 
-            SqlDataReader reader = command.ExecuteReader();
+                using SqlDataReader reader = command.ExecuteReader();
 
-            Producto? productoBuscado = null;
-            if(reader.Read()) {
-
-                productoBuscado = new Producto()
+                if (reader.Read())
                 {
-                    Id = reader.GetInt16(0),
-                    Nombre = reader.GetString(1),
-                    Precio = reader.GetDecimal(2),
-                    Stock = reader.GetInt32(3)
-                };
+
+                    return new Producto()
+                    {
+                        Id = reader.GetInt16(0),
+                        Nombre = reader.GetString(1),
+                        Precio = reader.GetDecimal(2),
+                        Stock = reader.GetInt32(3)
+                    };
+                }
+            } finally
+            {
+                Close();
             }
 
-            Close();
-
-            return productoBuscado;
+            return null;
         }
 
         public void RegistrarVenta(int idProducto, int cantidad, decimal monto)
@@ -107,7 +126,7 @@ namespace Ejercicio1
                 command2.ExecuteNonQuery();
 
                 transaction.Commit();
-                Console.WriteLine("Venta realizada satisfactoriamente!");
+                Console.WriteLine($"Venta con ID={idVenta} realizada satisfactoriamente!");
             } catch
             {
                 try
@@ -120,8 +139,10 @@ namespace Ejercicio1
 
                 throw;
             }
-
-            Close();
+            finally
+            {
+                Close();
+            }
         }
     }
 }
