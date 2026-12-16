@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="Ejercicio1/Ejercicio1.csproj" />
+  <Project Path="BloqueB/BloqueB.csproj" Id="1a749d01-3ce8-4129-b4db-e8dfbab50f6e" />
+  <Project Path="Ejercicio1/BloqueA.csproj" />
 </Solution>

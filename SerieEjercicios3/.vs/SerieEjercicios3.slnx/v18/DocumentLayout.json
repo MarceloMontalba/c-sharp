@@ -3,12 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D14A756F-C9AC-DD4F-3CD4-8CED59BEFAA6}|Ejercicio1\\Ejercicio1.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios3\\ejercicio1\\productosdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D14A756F-C9AC-DD4F-3CD4-8CED59BEFAA6}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\productosdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D14A756F-C9AC-DD4F-3CD4-8CED59BEFAA6}|Ejercicio1\\Ejercicio1.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios3\\ejercicio1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D14A756F-C9AC-DD4F-3CD4-8CED59BEFAA6}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1A749D01-3CE8-4129-B4DB-E8DFBAB50F6E}|BloqueB\\BloqueB.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios3\\bloqueb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A749D01-3CE8-4129-B4DB-E8DFBAB50F6E}|BloqueB\\BloqueB.csproj|solutionrelative:bloqueb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,33 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios3\\Ejercicio1\\Program.cs",
-              "RelativeDocumentMoniker": "Ejercicio1\\Program.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios3\\Ejercicio1\\Program.cs",
-              "RelativeToolTip": "Ejercicio1\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T17:00:54.915Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ProductosDB.cs",
-              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios3\\Ejercicio1\\ProductosDB.cs",
-              "RelativeDocumentMoniker": "Ejercicio1\\ProductosDB.cs",
-              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios3\\Ejercicio1\\ProductosDB.cs",
-              "RelativeToolTip": "Ejercicio1\\ProductosDB.cs",
-              "ViewState": "AgIAAIIAAAAAAAAAAAAuwHMAAAAvAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios3\\BloqueB\\Program.cs",
+              "RelativeDocumentMoniker": "BloqueB\\Program.cs",
+              "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios3\\BloqueB\\Program.cs",
+              "RelativeToolTip": "BloqueB\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T16:45:03.82Z",
+              "WhenOpened": "2026-12-16T02:33:35.92Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
