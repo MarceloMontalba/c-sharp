@@ -11,12 +11,12 @@
       "RelativeMoniker": "D:0:0:{FDE346A3-CF2D-4E9C-879D-212C575B2A53}|Ejercicio5\\Ejercicio5.csproj|solutionrelative:ejercicio5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FDE346A3-CF2D-4E9C-879D-212C575B2A53}|Ejercicio5\\Ejercicio5.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios1\\ejercicio5\\migrations\\20261210120203_creacioninicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FDE346A3-CF2D-4E9C-879D-212C575B2A53}|Ejercicio5\\Ejercicio5.csproj|solutionrelative:ejercicio5\\migrations\\20261210120203_creacioninicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FDE346A3-CF2D-4E9C-879D-212C575B2A53}|Ejercicio5\\Ejercicio5.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios1\\ejercicio5\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FDE346A3-CF2D-4E9C-879D-212C575B2A53}|Ejercicio5\\Ejercicio5.csproj|solutionrelative:ejercicio5\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE346A3-CF2D-4E9C-879D-212C575B2A53}|Ejercicio5\\Ejercicio5.csproj|c:\\users\\chelo\\documents\\github\\curso-csharp-1\\serieejercicios1\\ejercicio5\\migrations\\20261210120203_creacioninicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE346A3-CF2D-4E9C-879D-212C575B2A53}|Ejercicio5\\Ejercicio5.csproj|solutionrelative:ejercicio5\\migrations\\20261210120203_creacioninicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +30,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "20261210120203_CreacionInicial.cs",
               "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio5\\Migrations\\20261210120203_CreacionInicial.cs",
               "RelativeDocumentMoniker": "Ejercicio5\\Migrations\\20261210120203_CreacionInicial.cs",
@@ -39,12 +39,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T02:29:33.845Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "AppDbContextModelSnapshot.cs",
               "DocumentMoniker": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio5\\Migrations\\AppDbContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "Ejercicio5\\Migrations\\AppDbContextModelSnapshot.cs",
@@ -64,7 +63,7 @@
               "RelativeDocumentMoniker": "Ejercicio5\\Tarea.cs",
               "ToolTip": "C:\\Users\\chelo\\Documents\\GitHub\\curso-csharp-1\\SerieEjercicios1\\Ejercicio5\\Tarea.cs",
               "RelativeToolTip": "Ejercicio5\\Tarea.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAkwBYAAABgAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBgAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T12:44:07.83Z",
               "EditorCaption": "",

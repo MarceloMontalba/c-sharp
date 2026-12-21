@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BloqueA")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+15ded32d39d85b468d5f4083ec7c3e622e9e0a4a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+33f26c33629a960d271a3424e1a364805276909f")]
 [assembly: System.Reflection.AssemblyProductAttribute("BloqueA")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BloqueA")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
