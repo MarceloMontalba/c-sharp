@@ -1,0 +1,17 @@
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\bin\Debug\net10.0\EjerciciciosArchivos.exe
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\bin\Debug\net10.0\EjerciciciosArchivos.deps.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\bin\Debug\net10.0\EjerciciciosArchivos.runtimeconfig.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\bin\Debug\net10.0\EjerciciciosArchivos.runtimeconfig.dev.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\bin\Debug\net10.0\EjerciciciosArchivos.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\bin\Debug\net10.0\EjerciciciosArchivos.pdb
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\obj\Debug\net10.0\EjerciciciosArchivos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\obj\Debug\net10.0\EjerciciciosArchivos.AssemblyInfoInputs.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\obj\Debug\net10.0\EjerciciciosArchivos.AssemblyInfo.cs
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\obj\Debug\net10.0\EjerciciciosArchivos.csproj.CoreCompileInputs.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\obj\Debug\net10.0\EjerciciciosArchivos.sourcelink.json
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\obj\Debug\net10.0\EjerciciciosArchivos.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\obj\Debug\net10.0\refint\EjerciciciosArchivos.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\obj\Debug\net10.0\EjerciciciosArchivos.pdb
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\obj\Debug\net10.0\EjerciciciosArchivos.genruntimeconfig.cache
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\obj\Debug\net10.0\ref\EjerciciciosArchivos.dll
+C:\Users\chelo\Documents\GitHub\curso-csharp-1\EjerciciciosArchivos\EjerciciciosArchivos\obj\Debug\net10.0\Ejercici.3100ED90.Up2Date

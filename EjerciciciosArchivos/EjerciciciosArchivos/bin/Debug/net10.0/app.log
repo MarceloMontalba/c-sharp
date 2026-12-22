@@ -1,0 +1,33 @@
+[21/12/2026 22:40:08] Inicio de sesión
+[21/12/2026 22:40:08] Hello, World!
+[21/12/2026 22:40:08] Otro mensaje más
+[21/12/2026 22:43:56] Inicio de sesión
+[21/12/2026 22:43:56] Hello, World!
+[21/12/2026 22:43:56] AppStartup - Servicio iniciado en el puerto 5080
+[21/12/2026 22:43:56] DatabasePool - Conexión inicial establecida con la base de datos InventarioDB
+[21/12/2026 22:43:56] AuthService - Sesión iniciada para el usuario "m.rojas" desde 192.168.1.42
+[21/12/2026 22:43:56] CacheService - Clave "catalogo:destacados" no encontrada; consultando origen
+[21/12/2026 22:43:56] CacheService - Clave "catalogo:destacados" almacenada con expiración de 300 s.
+[21/12/2026 22:43:56] ProductService - El código de producto "PRD-9042" no está registrado en el catálogo.
+[21/12/2026 22:43:56] StockValidator - Stock bajo detectado para "PRD-1180" (disponible: 2, mínimo: 5).
+[21/12/2026 22:43:56] OrderService - No se pudo crear el pedido #4821: la cantidad solicitada (8) supera el stock disponible (2).
+[21/12/2026 22:44:00] Inicio de sesión
+[21/12/2026 22:44:00] Hello, World!
+[21/12/2026 22:44:00] AppStartup - Servicio iniciado en el puerto 5080
+[21/12/2026 22:44:00] DatabasePool - Conexión inicial establecida con la base de datos InventarioDB
+[21/12/2026 22:44:00] AuthService - Sesión iniciada para el usuario "m.rojas" desde 192.168.1.42
+[21/12/2026 22:44:00] CacheService - Clave "catalogo:destacados" no encontrada; consultando origen
+[21/12/2026 22:44:00] CacheService - Clave "catalogo:destacados" almacenada con expiración de 300 s.
+[21/12/2026 22:44:00] ProductService - El código de producto "PRD-9042" no está registrado en el catálogo.
+[21/12/2026 22:44:00] StockValidator - Stock bajo detectado para "PRD-1180" (disponible: 2, mínimo: 5).
+[21/12/2026 22:44:00] OrderService - No se pudo crear el pedido #4821: la cantidad solicitada (8) supera el stock disponible (2).
+[21/12/2026 22:46:08] Inicio de sesión
+[21/12/2026 22:46:08] Hello, World!
+[21/12/2026 22:46:08] AppStartup - Servicio iniciado en el puerto 5080
+[21/12/2026 22:46:08] DatabasePool - Conexión inicial establecida con la base de datos InventarioDB
+[21/12/2026 22:46:08] [ERROR] AuthService - Sesión iniciada para el usuario "m.rojas" desde 192.168.1.42
+[21/12/2026 22:46:08] CacheService - Clave "catalogo:destacados" no encontrada; consultando origen
+[21/12/2026 22:46:08] CacheService - Clave "catalogo:destacados" almacenada con expiración de 300 s.
+[21/12/2026 22:46:08] [ERROR] ProductService - El código de producto "PRD-9042" no está registrado en el catálogo.
+[21/12/2026 22:46:08] StockValidator - Stock bajo detectado para "PRD-1180" (disponible: 2, mínimo: 5).
+[21/12/2026 22:46:08] [ERROR] OrderService - No se pudo crear el pedido #4821: la cantidad solicitada (8) supera el stock disponible (2).
