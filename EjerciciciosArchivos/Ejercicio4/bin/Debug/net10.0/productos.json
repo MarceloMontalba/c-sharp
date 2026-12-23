@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 0,
+    "Nombre": "L\u00E1mpara de escritorio LED Plegable LumiSur Pro",
+    "Precio": 24990,
+    "Stock": 18
+  },
+  {
+    "Id": 1,
+    "Nombre": "Termo t\u00E9rmico de acero Cordillera 750 ml",
+    "Precio": 15490,
+    "Stock": 43
+  },
+  {
+    "Id": 2,
+    "Nombre": "Teclado mec\u00E1nico compacto \u00D1uble K65",
+    "Precio": 49990,
+    "Stock": 7
+  },
+  {
+    "Id": 3,
+    "Nombre": "Mochila urbana impermeable Araucan\u00EDa 22 L",
+    "Precio": 32990,
+    "Stock": 0
+  }
+]

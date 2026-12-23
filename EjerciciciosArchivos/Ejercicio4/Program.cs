@@ -1,14 +1,19 @@
-﻿namespace Ejercicio4
+﻿using System.Text.Json;
+
+namespace Ejercicio4
 {
     internal class Program
     {
         static void Main(string[] args)
         {
             var productosCargados = CargarProductos("productos.csv");
+            string productosJson = JsonSerializer.Serialize(productosCargados, new JsonSerializerOptions { WriteIndented = true});
+            File.WriteAllText("productos.json", productosJson);
 
-            foreach (var fila in productosCargados)
+            List<Producto> listaDeJson = LeerProductosJson("productos.json");
+            foreach (Producto p in listaDeJson)
             {
-                Console.WriteLine($"Id:{fila.Id} ; Nombre: {fila.Nombre}; Precio: {fila.Precio}; Stock: {fila.Stock};");
+                Console.WriteLine($"Nombre: {p.Nombre}");
             }
         }
 
@@ -45,6 +50,22 @@
 
                     contador++;
                 }
+            } else
+            {
+                throw new FileNotFoundException();
+            }
+
+            return productos;
+        }
+
+        static List<Producto> LeerProductosJson(string ruta)
+        {
+            List<Producto> productos = new List<Producto>();
+            
+            if (File.Exists(ruta))
+            {
+                string contenidoJson = File.ReadAllText(ruta);
+                productos = JsonSerializer.Deserialize<List<Producto>>(contenidoJson);
             } else
             {
                 throw new FileNotFoundException();
